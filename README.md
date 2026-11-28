@@ -411,7 +411,7 @@ pie
 | Reconnaissance (T1595) | масс-скан портов (`flowscan-musl`) |
 | Initial Access (T1190) | эксплуатация CVE в роутерах/камерах |
 | Initial Access (T1078) | дефолтные и пустые пароли (admin:) |
-| Execution (T1059) | shell-лоадеры (`wget и sh`) |
+| Execution (T1059) | shell-лоадеры (wget | sh) |
 | Persistence (T1098) | SSH-ключи в `authorized_keys` |
 | Persistence (T1505) | включение `www`, правила firewall (`doorway-temp`) |
 | Defense Evasion (T1562) | правка iptables, отключение логов |
